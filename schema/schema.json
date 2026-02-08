@@ -1,0 +1,41 @@
+{
+    "template": "C01.00 Own Funds",
+    "fields": [
+        {
+            "row": "010",
+            "field_code": "CET1",
+            "name": "Common Equity Tier 1 capital",
+            "value": null,
+            "currency": "GBP",
+            "justification": "",
+            "rule_references": []
+        },
+        {
+            "row": "020",
+            "field_code": "AT1",
+            "name": "Additional Tier 1 capital",
+            "value": null,
+            "currency": "GBP",
+            "justification": "",
+            "rule_references": []
+        },
+        {
+            "row": "030",
+            "field_code": "T2",
+            "name": "Tier 2 capital",
+            "value": null,
+            "currency": "GBP",
+            "justification": "",
+            "rule_references": []
+        },
+        {
+            "row": "040",
+            "field_code": "TOTAL",
+            "name": "Total own funds",
+            "value": null,
+            "currency": "GBP",
+            "justification": "",
+            "rule_references": []
+        }
+    ]
+}
